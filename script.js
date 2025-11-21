@@ -80,9 +80,10 @@ async function fetchOrder(orderId) {
 
 function getOrderSteps(status) {
   const statusMap = {
-    'Pending': 1,
-    'Processing': 2,
-    'Delivering': 3,
+    'Order placed': 1,
+    'Paid': 2,
+    'Prepared': 3,
+    'Delivering': 4,
     'Completed': 5
   };
   
