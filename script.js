@@ -175,7 +175,9 @@ function viewOrder(order) {
         </div>
         <div class="info-row">
           <span class="info-label">Status:</span>
-          <span class="info-value">${escapeHtml(order.status)}</span>
+          <span class="info-value">
+            ${escapeHtml(allSteps[getOrderSteps(order.status) - 1])}
+          </span>
         </div>
         <div class="info-row">
           <span class="info-label">Riot Account:</span>
